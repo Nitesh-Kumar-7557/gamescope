@@ -1,147 +1,102 @@
-# 🎮 GameScope
+# GameScope
 
-GameScope is a modern web application that helps users discover, search, and explore video games using real-time data from the RAWG Video Games Database API.
+A modern web application that displays a curated collection of video games with ratings and details. GameScope fetches real-time game data from the RAWG Video Games Database API and presents them in an attractive, responsive card layout.
 
-The application provides a clean and responsive interface where users can browse games, view detailed information, filter results based on different criteria, and sort games according to ratings, popularity, and release dates.
+## 🎮 Features
 
-This project is built as part of a learning milestone to practice real-world frontend architecture, API integration, and performance-focused development using modern web technologies.
+- **Real-time Game Data**: Fetches current game information from the RAWG API
+- **Game Cards**: Each game is displayed with:
+  - Game title
+  - Rating (out of 5 stars)
+  - Background cover image
+  - "Play Now" action button
+- **Loading Indicator**: Professional loading spinner while data is being fetched
+- **Responsive Design**: Adapts seamlessly to different screen sizes
+- **Error Handling**: Graceful error messages if data fails to load
+- **Modern UI**: Clean, minimalist design with smooth animations
 
----
+## 📱 Responsive Behavior
 
-## 🚀 Project Purpose
+- **Desktop (1130px+)**: Two-column card layout with horizontal card orientation
+- **Mobile/Tablet (<1130px)**: Single-column layout with vertical card orientation
 
-The main goal of GameScope is to build a scalable and performant game discovery platform while focusing on:
+## 🛠️ Technologies Used
 
-* Understanding real-world API integration
-* Writing clean and maintainable TypeScript code
-* Building UI using TailwindCSS utility-first approach
-* Using Next.js features like Server Components and routing
-* Implementing search, filtering, and sorting functionality
+- **Frontend**: HTML5, CSS3, JavaScript (Vanilla)
+- **API**: [RAWG Video Games Database API](https://rawg.io/api)
+- **Styling**: Custom CSS with flexbox layout and media queries
 
----
+## 📁 Project Structure
 
-## 🌐 Public API Used
+```
+gamescope/
+├── index.html      # Main HTML file with page structure
+├── script.js       # JavaScript logic for data fetching and rendering
+├── style.css       # Styling and responsive design
+└── README.md       # Project documentation
+```
 
-This project uses the **RAWG Video Games Database API**.
+## 🚀 Getting Started
 
-RAWG provides comprehensive video game data including:
+### Prerequisites
+- A modern web browser (Chrome, Firefox, Safari, Edge)
+- Internet connection (to fetch game data from RAWG API)
 
-* Game titles
-* Ratings
-* Release dates
-* Platforms
-* Genres
-* Screenshots
-* Descriptions
-* Publishers and developers
+### Installation
 
-API Documentation: https://rawg.io/apidocs
-
----
-
-## ✨ Planned Features
-
-### 🔎 Game Discovery
-
-* Browse trending and popular games
-* Infinite scrolling or pagination
-
-### 🔍 Search
-
-* Search games by name
-
-### 🎯 Filtering
-
-* Filter by genre
-* Filter by platform
-* Filter by release year
-
-### 📊 Sorting
-
-* Sort by rating
-* Sort by popularity
-* Sort by release date
-
-### 📄 Game Details Page
-
-* Full description
-* Screenshots
-* Platforms
-* Genres
-* Ratings
-* Release information
-
-### ⚡ Performance Features (Later Milestones)
-
-* Server-side data fetching
-* Optimized image loading
-* Skeleton loaders / loading states
-* Error handling UI
-
----
-
-## 🛠️ Tech Stack
-
-* **Framework:** Next.js
-* **Language:** TypeScript
-* **Styling:** TailwindCSS
-* **API Calls:** Native Fetch API (No Axios or external data libraries)
-* **Version Control:** Git & GitHub
-
----
-
-## 📁 Project Setup
-
-### 1️⃣ Clone the Repository
+1. Clone or download the project files
+2. Open `index.html` in your web browser
+3. The application will automatically load and display games
 
 ```bash
-git clone https://github.com/your-username/gamescope.git
-cd gamescope
+# Simply open the file:
+open index.html
 ```
 
-### 2️⃣ Install Dependencies
+## 💻 How It Works
 
-```bash
-npm install
-```
+1. **Page Load**: The loading spinner appears on page load
+2. **Data Fetch**: JavaScript sends a request to the RAWG API to fetch games
+3. **Rendering**: Game cards are dynamically created and displayed
+4. **Spinner Hide**: After 1 second, the loading spinner is hidden
+5. **Display**: Users can see all game cards with curation and ratings
 
-### 3️⃣ Add Environment Variables
+## 🔗 API Integration
 
-Create a `.env.local` file in the root directory:
+The application uses the **RAWG Video Games Database API**:
 
-```
-NEXT_PUBLIC_RAWG_API_KEY=your_api_key_here
-```
+- **Endpoint**: `https://api.rawg.io/api/games`
+- **API Key**: Included in the application.
+- **Data Retrieved**: Game titles, ratings, and background images
 
-### 4️⃣ Run Development Server
+## 🎨 Styling Highlights
 
-```bash
-npm run dev
-```
+- **Card Design**: Clean card layout with image preview and content section
+- **Loading Spinner**: Animated circular spinner for better UX
+- **Responsive**: Breakpoint at 1130px for different layouts
+- **Button Styling**: Interactive "Play Now" buttons on each card
 
-Open http://localhost:3000 in your browser.
+## ⚠️ Error Handling
+
+If an error occurs during data fetching, the application displays an error message instead of the loading spinner, allowing users to understand what went wrong.
+
+## 🔮 Future Enhancements
+
+Potential improvements for future versions:
+- Search and filter functionality
+- Game category/genre filtering
+- Pagination for browsing more games
+- Click-through to game details page
+- Favorites/wishlist feature
+- Dark mode toggle
+- Game sorting options (by rating, popularity, etc.)
+
+## 📝 License
+
+This project is open source and available for educational purposes.
+
+## 🤝 Contributing
+
+Feel free to fork, modify, and improve this project!
 
 ---
-
-## 🎯 Future Improvements
-
-* Dark / Light theme toggle
-* Wishlist / Favorites system
-* Debounced search
-* Advanced filters
-* SEO optimization
-* Caching and revalidation
-* Mobile-first UX refinements
-
----
-
-## 📌 Status
-
-🚧 Currently in Planning & Initial Development Phase
-
----
-
-## 👨‍💻 Author
-
-Nitesh Kumar
-Frontend Developer Learner
